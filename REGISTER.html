@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clash Of BaNG | Register</title>
+    <link rel="stylesheet" href="css-codee/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="logo">Clash Of BaNG</div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="TROOPS.html">Troops</a></li>
+                <li><a href="GALLERY.html">Gallery</a></li>
+                <li><a href="ABOUT.html" >About</a></li>
+                <li><a href="REGISTER.html" class="active">Register</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="register-container">
+            <h2>Begin your legend, Traveler</h2>
+            <div class="form-box">
+                <form id="registerform" onsubmit="return validasidata()">
+                    <input type="text" id="nama" placeholder="NAME">
+
+                    <div class="flex-row">
+                        <select id="gender">
+                            <option value="">GENDER</option>
+                            <option value="Male">Male</option>
+                            <option value="Female">Female</option>
+                            <option value="Other">Other</option>
+                        </select>
+                        <input type="number" id="usia" placeholder="AGE">
+                    </div>
+
+                    <input type="text" id="email" placeholder="EMAIL/USERNAME">
+
+                    <div class="password-wrapper">
+                        <input type="password" id="sandi" placeholder="PASSWORD">
+                        <span class="eye-icon">👁️</span>
+                    </div>
+
+                    <select id="favtroop">
+                        <option value="">FAVOURITE TROOP</option>
+                        <option value="Atsushi">Nakajima Atsushi</option>
+                        <option value="Dazai">Dazai Osamu</option>
+                        <option value="Fukuzawa">Fukuzawa Yukichi</option>
+                        <option value="Chuuya">Nakahara Chuuya</option>
+                        <option value="Akutagawa">Akutagawa Ryunosuke</option>
+                        <option value="Mori">Mori Ougai</option>
+                        <option value="Poe">Poe</option>
+                        <option value="Francis">Francis Scott Fitzgerald</option>
+                        <option value="Margaret">Margaret Mitchell</option>
+                        <option value="Shibusawa">Shibusawa Eiichi</option>
+                        <option value="Fyodor">Fyodor Dostoevsky</option>
+                        <option value="Gide">Gide</option>
+                    </select>
+
+                    <textarea id="reason" placeholder="REASON TO JOIN"></textarea>
+                    
+                    <div class="checkbox-wrapper">
+                        <input type="checkbox" id="agree">
+                        <span>I agree to the terms and conditions</span>
+                    </div>
+
+                    <button type="submit" class="btn-register">REGISTER</button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+        <footer class="footer">
+
+        <div class="footer-container">
+            <div class="footer-col left">
+                <h2>Clash Of Bangs</h2>
+                <p>Empowering The Clash community since 2018.
+                    Clash of BaNG is a growing collective across Jakarta,
+                    Bandung, and Sanur, built by fans, for fans, to celebrate
+                    the strategy and lore of our favourite fantasy world.
+                </p>
+            </div>
+
+            <div class="footer-col center">
+                <h3>Link</h3>
+                <a href="index.html">Home</a>
+                <a href="TROOPS.html">Troops</a>
+                <a href="GALLERY.html">Gallery</a>
+                <a href="ABOUT.html">About</a>
+                <a href="REGISTER.html">Register</a>
+            </div>
+    
+            <div class="footer-col right">
+                <h3>Community Hub</h3>
+                <p>Jakarta</p>
+                <p>Bandung</p>
+                <p>Sanur</p>
+            </div>
+        </div>
+
+    </footer>
+
+
+    <script src="js-codee/script.js"></script>
+</body>
+</html>
